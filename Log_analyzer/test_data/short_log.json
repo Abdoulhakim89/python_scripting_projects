@@ -1,0 +1,8 @@
+[
+{"timestamp":"2024-01-16T08:12:10","level":"INFO","message":"Application started"},
+{"timestamp":"2024-01-16T08:13:22","level":"ERROR","message":"Authentication failed"},
+{"timestamp":"2024-01-16T08:14:05","level":"WARNING","message":"CPU usage high"},
+{"timestamp":"2024-01-16T08:15:48","level":"ERROR","message":"Authentication failed"},
+{"timestamp":"2024-01-16T08:16:30","level":"INFO","message":"User session created"},
+{"timestamp":"2024-01-16T08:17:55","level":"ERROR","message":"Database timeout"}
+]
